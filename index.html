@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Vehicle Payment Comparison - Compare Auto Financing Options</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" id="pageDescription" content="Compare vehicle financing options: cash purchase, bank loans, operating lease, and lease-to-own. Calculate total costs and find the best deal for your car purchase.">
+    <meta name="keywords" content="vehicle financing, car loan calculator, lease vs buy, auto financing comparison, car payment calculator, vehicle lease calculator">
+    <meta name="author" content="Vehicle Payment Comparison">
+    <link rel="canonical" href="https://yoursite.com/" id="canonicalUrl">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoursite.com/" id="ogUrl">
+    <meta property="og:title" id="ogTitle" content="Vehicle Payment Comparison - Compare Auto Financing Options">
+    <meta property="og:description" id="ogDescription" content="Compare vehicle financing options: cash purchase, bank loans, operating lease, and lease-to-own. Calculate total costs and find the best deal for your car purchase.">
+    <meta property="og:image" content="https://yoursite.com/icon.png">
+    <meta property="og:locale" content="en_US" id="ogLocale">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="zh_CN">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://yoursite.com/" id="twitterUrl">
+    <meta name="twitter:title" id="twitterTitle" content="Vehicle Payment Comparison - Compare Auto Financing Options">
+    <meta name="twitter:description" id="twitterDescription" content="Compare vehicle financing options and calculate total costs to find the best deal for your car purchase.">
+    <meta name="twitter:image" content="https://yoursite.com/icon.png">
+    
+    <!-- Performance Optimization -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon.png">
+    <script>
+        // Set initial lang attribute based on browser or saved preference
+        const savedLang = localStorage.getItem('preferredLanguage');
+        const browserLang = navigator.language.split('-')[0];
+        const langMap = {'en':'en','es':'es','fr':'fr','zh':'zh','hi':'hi','ar':'ar','bn':'bn','ru':'ru','pt':'pt','id':'id'};
+        const initialLang = savedLang || langMap[browserLang] || 'en';
+        document.documentElement.lang = initialLang;
+        if (initialLang === 'ar') document.documentElement.dir = 'rtl';
+    </script>
+    
+    <!-- Schema.org JSON-LD for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Vehicle Payment Comparison",
+      "description": "Compare vehicle financing options including cash purchase, bank loans, operating lease, and lease-to-own. Calculate and compare total costs to find the best deal.",
+      "url": "https://yoursite.com",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "featureList": "Vehicle financing comparison, loan calculator, lease calculator, cost breakdown analysis",
+      "inLanguage": ["en", "es", "fr", "zh", "hi", "ar", "bn", "ru", "pt", "id"]
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to main content for accessibility & SEO -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner">
+        <div class="header-content">
+            <img src="icon.png" alt="Vehicle Payment Comparison Calculator" class="logo" loading="eager">
+            <div class="header-text">
+                <h1>Vehicle Payment Comparison</h1>
+                <p class="subtitle">Compare different payment options to find the best deal</p>
+            </div>
+            <div class="language-selector-container">
+                <select id="languageSelector" class="language-selector" aria-label="Select Language">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="es">🇪🇸 Español</option>
+                    <option value="fr">🇫🇷 Français</option>
+                    <option value="zh">🇨🇳 中文</option>
+                    <option value="hi">🇮🇳 हिन्दी</option>
+                    <option value="ar">🇸🇦 العربية</option>
+                    <option value="bn">🇧🇩 বাংলা</option>
+                    <option value="ru">🇷🇺 Русский</option>
+                    <option value="pt">🇧🇷 Português</option>
+                    <option value="id">🇮🇩 Bahasa Indonesia</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="container" role="main">
+        <!-- SEO Intro Section -->
+        <section class="intro-section" style="margin-bottom: 2rem;">
+            <p class="intro-text">
+                Compare vehicle financing options and discover which payment method saves you the most money. 
+                Our calculator helps you analyze cash purchases, bank loans, operating leases (LLD), and lease-to-own (LOA) 
+                agreements with detailed cost breakdowns over multiple ownership scenarios.
+            </p>
+        </section>
+        <div class="comparison-grid">
+            <!-- Left Option -->
+            <div class="option-panel" id="optionA">
+                <div class="panel-header">
+                    <h2>Option A</h2>
+                </div>
+                
+                <div class="payment-type-selector">
+                    <label for="paymentTypeA">Payment Type</label>
+                    <select id="paymentTypeA" class="payment-select">
+                        <option value="">Select a payment type</option>
+                        <option value="cash">Cash Purchase</option>
+                        <option value="loan">Bank Loan</option>
+                        <option value="lld">Operating Lease (Rent-to-Use)</option>
+                        <option value="loa">Lease-to-Own</option>
+                    </select>
+                </div>
+
+                <form id="formA" class="payment-form"></form>
+            </div>
+
+            <!-- Right Option -->
+            <div class="option-panel" id="optionB">
+                <div class="panel-header">
+                    <h2>Option B</h2>
+                </div>
+                
+                <div class="payment-type-selector">
+                    <label for="paymentTypeB">Payment Type</label>
+                    <select id="paymentTypeB" class="payment-select">
+                        <option value="">Select a payment type</option>
+                        <option value="cash">Cash Purchase</option>
+                        <option value="loan">Bank Loan</option>
+                        <option value="lld">Operating Lease (Rent-to-Use)</option>
+                        <option value="loa">Lease-to-Own</option>
+                    </select>
+                </div>
+
+                <form id="formB" class="payment-form"></form>
+            </div>
+        </div>
+
+        <!-- Compare Button -->
+        <div class="compare-section">
+            <button id="compareBtn" class="compare-btn" disabled>Compare Options</button>
+        </div>
+
+        <!-- Results Section -->
+        <div id="results" class="results-section" style="display: none;">
+            <h2>Comparison Results</h2>
+            <p class="scenarios-subtitle">Compare the total cost based on how long you plan to keep the vehicle before selling it</p>
+            
+            <div class="scenarios-grid">
+                <div class="scenario-card">
+                    <h3>Keep 3 Years</h3>
+                    <p class="scenario-description">Ownership duration before resale</p>
+                    <div class="scenario-content" id="scenario3"></div>
+                </div>
+                <div class="scenario-card">
+                    <h3>Keep 5 Years</h3>
+                    <p class="scenario-description">Ownership duration before resale</p>
+                    <div class="scenario-content" id="scenario5"></div>
+                </div>
+                <div class="scenario-card">
+                    <h3>Keep 7 Years</h3>
+                    <p class="scenario-description">Ownership duration before resale</p>
+                    <div class="scenario-content" id="scenario7"></div>
+                </div>
+            </div>
+
+            <!-- Toggle Charts Button -->
+            <button id="toggleCharts" class="toggle-btn">Show Charts</button>
+            
+            <!-- Charts Section (Hidden by default) -->
+            <div id="chartsSection" class="charts-section" style="display: none;">
+                <div class="chart-container">
+                    <canvas id="comparisonChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Detailed Breakdown (Hidden by default) -->
+            <details class="details-section">
+                <summary>Detailed Breakdown</summary>
+                <div id="detailedBreakdown" class="breakdown-content"></div>
+            </details>
+        </div>
+    </main>
+
+    <footer role="contentinfo">
+        <p>All calculations are estimates. Consult a financial advisor for personalized advice.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#main-content">Back to top</a>
+        </nav>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
